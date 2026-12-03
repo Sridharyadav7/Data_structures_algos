@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3350-adjacent-increasing-subarrays-detection-ii) |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3536-maximum-product-of-two-digits) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3946-maximum-number-of-items-from-sale-i) |
