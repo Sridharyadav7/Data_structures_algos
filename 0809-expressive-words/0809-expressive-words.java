@@ -1,12 +1,6 @@
 class Solution {
     public int expressiveWords(String s, String[] words) {
         int len = words.length;
-        Map<Character, Integer> map = new LinkedHashMap<>();
-
-        for (char c: s.toCharArray()) {
-            map.put(c, map.getOrDefault(c, 0) + 1);
-        }
-
         int res = 0;
         int cnt = 0;
 
