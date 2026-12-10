@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2295-replace-elements-in-an-array) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2661-first-completely-painted-row-or-column](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2661-first-completely-painted-row-or-column) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1590-make-sum-divisible-by-p](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1590-make-sum-divisible-by-p) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1980-find-unique-binary-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1980-find-unique-binary-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2295-replace-elements-in-an-array) |
 | [2374-node-with-highest-edge-score](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2374-node-with-highest-edge-score) |
 | [2661-first-completely-painted-row-or-column](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2661-first-completely-painted-row-or-column) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -659,6 +661,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1260-shift-2d-grid) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1389-create-target-array-in-the-given-order) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Minimum Spanning Tree
