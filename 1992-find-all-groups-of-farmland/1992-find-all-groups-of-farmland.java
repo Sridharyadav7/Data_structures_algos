@@ -25,7 +25,7 @@ class Solution {
         return res;
     }
     public int[] bfs(int land[][], int row, int col) {
-        Queue<Pair> que = new LinkedList<>();
+        Queue<Pair> que = new ArrayDeque<>();
         int delRow[] = {-1, 0, 1, 0};
         int delCol[] = {0, -1, 0, 1};
         que.add(new Pair(row, col));
