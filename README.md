@@ -535,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -922,4 +923,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
