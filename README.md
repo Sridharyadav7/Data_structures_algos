@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1048-longest-string-chain) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1162-as-far-from-land-as-possible) |
+| [1253-reconstruct-a-2-row-binary-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -432,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0678-valid-parenthesis-string) |
 | [0846-hand-of-straights](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0846-hand-of-straights) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1253-reconstruct-a-2-row-binary-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
 | [1386-cinema-seat-allocation](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1386-cinema-seat-allocation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0934-shortest-bridge](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0934-shortest-bridge) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1162-as-far-from-land-as-possible) |
+| [1253-reconstruct-a-2-row-binary-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1277-count-square-submatrices-with-all-ones) |
