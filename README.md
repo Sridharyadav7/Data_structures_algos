@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2104-sum-of-subarray-ranges) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2256-minimum-average-difference](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2295-replace-elements-in-an-array) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1590-make-sum-divisible-by-p](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1590-make-sum-divisible-by-p) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1980-find-unique-binary-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1980-find-unique-binary-string) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2295-replace-elements-in-an-array](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2295-replace-elements-in-an-array) |
 | [2374-node-with-highest-edge-score](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2374-node-with-highest-edge-score) |
 | [2661-first-completely-painted-row-or-column](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2661-first-completely-painted-row-or-column) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [1980-find-unique-binary-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1980-find-unique-binary-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2381-shifting-letters-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2381-shifting-letters-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2390-removing-stars-from-a-string) |
@@ -351,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1791-find-center-of-star-graph](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2374-node-with-highest-edge-score](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2374-node-with-highest-edge-score) |
 | [2685-count-the-number-of-complete-components](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2685-count-the-number-of-complete-components) |
@@ -689,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Simulation
 |  |
@@ -941,6 +946,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Brainteaser
 |  |
 | ------- |
