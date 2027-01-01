@@ -334,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0310-minimum-height-trees](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0310-minimum-height-trees) |
 | [0684-redundant-connection](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0785-is-graph-bipartite) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0113-path-sum-ii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0310-minimum-height-trees](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0310-minimum-height-trees) |
 | [0337-house-robber-iii](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0337-house-robber-iii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0417-pacific-atlantic-water-flow) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0301-remove-invalid-parentheses](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0301-remove-invalid-parentheses) |
+| [0310-minimum-height-trees](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0542-01-matrix) |
@@ -692,6 +695,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0310-minimum-height-trees](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/0310-minimum-height-trees) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sridharyadav7/Data_structures_algos/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
